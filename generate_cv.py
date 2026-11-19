@@ -252,8 +252,8 @@ run(p,
     "Electronic Engineer with Master's degrees in Mathematical Engineering and Artificial Intelligence. "
     "10+ years bridging hardware and software — from embedded systems and signal processing to scalable "
     "ML infrastructure in production. Currently a professor at ECFM-USAC (Simulation & Instrumentation labs) "
-    "and development engineer for the LAGO project, while serving as MLOps Engineer at Vana.gt for the "
-    "Data Science Risk team. Volunteer firefighter with SPRAT Level 1 rope access certification.",
+    "and development engineer for the LAGO project, while serving as Senior MLOps Engineer at Vana.gt for the "
+    "Data Science Risk team. Volunteer firefighter with SPRAT Level 1 rope access and ITRA Level 2 technical rescue certifications.",
     size=8.5, color=TEXT)
 
 # Key highlights
@@ -311,7 +311,7 @@ entry("Profesor", "ECFM, Universidad de San Carlos de Guatemala", "Ene 2024 – 
     "Catedrático de Laboratorio de Simulación y Laboratorio de Instrumentación.",
 ])
 
-entry("Machine Learning Engineer", "Vana", "2022 – Actualidad", [
+entry("Senior MLOps Engineer", "Vana", "2022 – Actualidad", [
     "MLOps para el equipo Data Science RISK — entrenamiento, despliegue y monitoreo de modelos a escala.",
 ])
 
@@ -411,10 +411,10 @@ entry("Galonista II — Bombero Voluntario",
     "Décima compañía, área metropolitana. 14 años de servicio activo.",
 ])
 
-entry("Técnico en accesos con cuerdas — Nivel 1",
-      "Society of Professional Rope Access Technicians (SPRAT)",
+entry("Accesos y rescate con cuerdas — SPRAT Nivel 1 · ITRA Nivel 2",
+      "SPRAT (2025) · International Technical Rescue Association (2026)",
       "2025 – Actualidad", [
-    "Acceso con cuerdas para trabajo seguro en alturas, normativas de seguridad, técnicas de rescate y equipos especializados.",
+    "Acceso con cuerdas (SPRAT) y rescate técnico con cuerdas (ITRA): camilla, suspendidos, ventaja mecánica.",
 ])
 
 sub_label("Formación complementaria")
